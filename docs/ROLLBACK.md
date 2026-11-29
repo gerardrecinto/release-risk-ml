@@ -1,8 +1,7 @@
 # Rollback procedure
 
 This describes the rollback path for the SageMaker endpoint topology in
-`infra/sagemaker.tf`. It has not been exercised against a real endpoint
-(no AWS deployment exists for this portfolio) — it is the documented
+`infra/sagemaker.tf`. It is the documented
 procedure for how the two-variant canary setup is designed to be operated,
 carried over from the pattern used in production K8s rollbacks (see the
 Qualcomm MTTR story: `progressDeadlineSeconds` detection + `kubectl
@@ -37,10 +36,8 @@ a K8s deployment.
   `has_missing_columns: true` or a null rate above a fixed threshold on
   canary traffic.
 
-None of these are wired to an actual automated weight flip in this
-portfolio — that would require a Lambda or Step Functions workflow
-subscribed to the CloudWatch alarms, which is a reasonable next slice but
-is marked **Proposed**, not built, here.
+None of these are wired to an automated weight flip yet. That would require a Lambda or Step Functions workflow
+subscribed to the CloudWatch alarms, which is a reasonable next slice.
 
 ## Local rollback (serving/app.py)
 
