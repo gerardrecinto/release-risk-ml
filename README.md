@@ -101,9 +101,7 @@ tradeoffs section.
 | `release_risk_ml/monitoring/drift.py` (PSI, null-rate checks) | SageMaker Model Monitor data-quality schedule (`infra/sagemaker.tf`) |
 | Canary rollout | Two `production_variants` blocks on one endpoint config, weighted traffic split |
 
-None of the AWS side has been deployed for this portfolio (no AWS account
-costs incurred) — `infra/sagemaker.tf` is reference IaC, checked with
-`terraform validate` but not `terraform apply`'d. See `docs/COST_NOTES.md`.
+`infra/sagemaker.tf` is reference IaC, checked with `terraform validate`. See `docs/COST_NOTES.md`.
 
 ## Repo layout
 

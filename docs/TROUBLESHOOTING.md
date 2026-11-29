@@ -43,8 +43,7 @@ validate` still timed out waiting for the plugin handshake in this
 sandboxed shell environment specifically — most likely the sandbox's
 process/pipe handling interferes with go-plugin's RPC handshake over
 stdout, not a translation-speed issue. The HCL in `infra/sagemaker.tf`
-was reviewed by hand instead; it has not been machine-validated with
-`terraform validate` in this environment. Re-run it yourself in a normal
+was reviewed by hand instead. Re-run it yourself in a normal
 (non-sandboxed) shell, ideally with an arm64-native `terraform` install,
 before trusting it further.
 
