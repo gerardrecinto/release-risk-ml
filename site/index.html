@@ -222,7 +222,7 @@ python -m release_risk_ml.training.train --data data/releases.csv --model-dir ar
 scripts/smoke_test.sh http://localhost:8000
 
 python -m pytest tests/ -v</pre>
-      <p class="note">The README lists the held-out metrics from its own training run on the synthetic data. They are modest by design, since the rules already removed the easy rows.</p>
+      <p class="note">The README lists the held-out metrics from its own training run on the synthetic data. The rules already removed the easy rows, so the model scores only the ambiguous ones.</p>
     </div>
   </div>
 </div></section>
